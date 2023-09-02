@@ -17,3 +17,7 @@
 <h3>Diagrama de Clases Inicial</h3>
 
 <img src="https://github.com/PUJ-ICM-6805/HAFFA/assets/104538290/8bbea09f-f3ed-430c-9cbc-b2226ec9a58b" alt="Diagrama de Clases" width="900">
+
+<h3>Flujo principal de la aplicación y mockups</h3>
+
+<a href="https://www.figma.com/file/ohTVshnhUaPm1klj99IoN1/Untitled?type=design&node-id=0%3A1&mode=design&t=szRRn4wRFDld2kHB-1" target="_blank"> Link Mockup y navegación  </a>
